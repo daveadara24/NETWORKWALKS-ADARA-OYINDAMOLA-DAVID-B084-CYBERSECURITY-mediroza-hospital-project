@@ -140,3 +140,7 @@ cat << 'EOF' > 04_Reporting/remediation.md
 - Use strong, unique passwords for all patient reports (e.g., derived from patient DOB + unique ID).
 - Do not store the passwords in plaintext within the same database.
 EOF
+<img width="1339" height="667" alt="Screenshot 2026-12-06 081204" src="https://github.com/user-attachments/assets/2a9d280c-a204-4093-beca-2861e9ecbf75" />
+<img width="1365" height="525" alt="Screenshot 2026-12-06 081428" src="https://github.com/user-attachments/assets/11194b70-7488-4430-ab27-b3fbd4dda83c" />
+<img width="1254" height="683" alt="Screenshot 2026-12-06 081254" src="https://github.com/user-attachments/assets/3e93efe6-4420-4fec-a037-8607ca123e0e" />
+<img width="1365" height="525" alt="Screenshot 2026-12-06 081428" src="https://github.com/user-attachments/assets/acbeb83b-3b7f-4709-baef-98cb11abde4f" />
